@@ -1,0 +1,19 @@
+{{/* Fetch at build time. If any page is unavailable, use the complete local snapshot. */}}
+{{- $people := slice -}}
+{{- $ok := false -}}
+{{- $api := printf "https://api.github.com/repos/pykale/pykale/contributors?per_page=100&page=%d" . -}}
+{{- with resources.GetRemote $api -}}
+  {{- if not .Err -}}
+    {{- $page := transform.Unmarshal .Content -}}
+    {{- range where $page "type" "User" -}}
+      {{- $people = $people | append (dict "login" .login "id" (int .id)) -}}
+    {{- end -}}
+    {{- $ok = true -}}
+    {{- if eq (len $page) 100 -}}
+      {{- $more := partial "pykale-contributors.html" (add $ 1) -}}
+      {{- $ok = $more.ok -}}
+      {{- $people = $people | append $more.people -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "ok" $ok "people" $people) -}}

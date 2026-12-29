@@ -1,0 +1,18 @@
+{{- $data := partial "pykale-contributors.html" 1 -}}
+{{- $people := $data.people -}}
+{{- if or (not $data.ok) (not $people) -}}
+  {{- warnf "GitHub contributors unavailable. Using the bundled PyKale contributor list." -}}
+  {{- $people = site.Data.pykale_contributors -}}
+{{- end -}}
+{{- $byName := dict -}}
+{{- range $people -}}
+  {{- $byName = merge $byName (dict (lower .login) .) -}}
+{{- end -}}
+<ul class="pk-people" aria-label="PyKale commit authors">
+  {{- range $key, $person := $byName }}
+  <li><a href="https://github.com/{{ $person.login }}">
+    <img src="https://avatars.githubusercontent.com/u/{{ int $person.id }}?s=80&amp;v=4" alt="" width="36" height="36" loading="lazy" referrerpolicy="no-referrer">
+    <span>@{{ $person.login }}</span>
+  </a></li>
+  {{- end }}
+</ul>

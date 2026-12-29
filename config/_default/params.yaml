@@ -17,8 +17,8 @@ marketing:
   seo:
     site_type: Organization
     local_business_type: 'Education'
-    org_name: 'Accessible machine learning from multiple sources for interdisciplinary research.'
-    description: 'Accessible machine learning from multiple sources for interdisciplinary research.'
+    org_name: 'PyKale'
+    description: 'PyKale is an open-source PyTorch library for multimodal and transfer learning. Try a notebook, explore research examples and cite PyKale.'
     twitter: 'haipinglu'
   analytics:
     google_analytics: 'G-85CJYN9CVS'
@@ -36,7 +36,7 @@ header:
     show_logo: true
     show_language: false
     show_day_night: true
-    show_search: true
+    show_search: false
     highlight_active_link: false
 
 footer:
@@ -84,7 +84,7 @@ features:
     commento:
       url: ''
   search:
-    provider: wowchemy
+    provider: ''
     algolia:
       app_id: ''
       api_key: ''
@@ -103,6 +103,6 @@ extensions:
     local_backend: false
   isotope:
     # Enable if you use the Portfolio widget or Publication filter
-    enable: true
+    enable: false
   academicons:
     enable: true

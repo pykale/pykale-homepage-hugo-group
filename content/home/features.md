@@ -1,58 +1,44 @@
 ---
-# An instance of the Featurette widget.
-# Documentation: https://wowchemy.com/docs/page-builder/
-widget: featurette
-
-# This file represents a page section.
-headless: true
-
-# Order that this section appears on the page.
+widget: blank
 weight: 30
-
-title: 
-subtitle:
-
-# Showcase personal skills or business features.
-# - Add/remove as many `feature` blocks below as you like.
-# - For available icons, see: https://wowchemy.com/docs/page-builder/#icons
-feature:
-- description: Learn from data of multiple sources (modalities / domains) under one roof.
-  icon: multiple-inputs-svgrepo-com
-  icon_pack: "custom"
-  name: Multimodal/Transfer Learning
-- description: Separate code and configurations for non-programmers to configure systems without coding.
-  icon: universal-access-solid
-  icon_pack: "custom"
-  name: Accessible Machine Learning
-- description: All machine learning workflows follow a standardized six-step pipeline.
-  icon: ai-platform-unified-svgrepo-com
-  icon_pack: "custom"
-  name: Unified Pipeline-based API
-# - description: Deep embedding into the PyTorch ecosystem and being an official member of it.
-#   icon: camera-retro
-#   icon_pack: fas
-#   name: PyTorch Ecosystem
-
-# https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md
-# Uncomment to use emoji icons.
-#- icon: ":smile:"
-#  icon_pack: "emoji"
-#  name: "Emojiness"
-#  description: "100%"  
-
-# Good source: https://www.svgrepo.com/ 
-# Uncomment to use custom SVG icons.
-# Place your custom SVG icon in `assets/media/icons/`.
-# Reference the SVG icon name (without `.svg` extension) in the `icon` field.
-# For example, reference `assets/media/icons/xyz.svg` as `icon: 'xyz'`
-#- icon: "your-custom-icon-name"
-#  icon_pack: "custom"
-#  name: "Surfing"
-#  description: "90%"
+headless: true
+design:
+  columns: '1'
 ---
 
-## What is PyKale?
-
-PyKale is a Python library providing accessible machine learning from multiple data sources for interdisciplinary research, particularly multimodal learning and transfer learning, named collectively as **K**nowledge-**a**ware machine **le**arning (Kale).
-
-✅ Listed in the official [PyTorch Landscape](https://landscape.pytorch.org/) as one of only four libraries under "Multimodal", alongside MMF (Meta), NeMo (NVIDIA), and USB (Microsoft).
+<div class="pk-subhead">
+  <h2>Research examples</h2>
+  <a href="https://github.com/pykale/pykale/tree/main/examples">All PyKale examples <span aria-hidden="true">→</span></a>
+</div>
+<div class="pk-examples">
+  <a href="https://github.com/pykale/pykale/tree/main/examples/avmnist_multimodal">
+    <i class="fas fa-wave-square" aria-hidden="true"></i>
+    <h3>Images and sound</h3>
+    <p>Can a model recognise a digit more reliably when it can both see and hear it?</p>
+    <strong>Explore AVMNIST <span aria-hidden="true">→</span></strong>
+  </a>
+  <a href="https://github.com/pykale/pykale/tree/main/examples/bindingdb_drugban">
+    <i class="fas fa-project-diagram" aria-hidden="true"></i>
+    <h3>Drug discovery</h3>
+    <p>Can a model predict interactions for new combinations of drugs and proteins?</p>
+    <strong>Explore DrugBAN <span aria-hidden="true">→</span></strong>
+  </a>
+  <a href="https://pykale.github.io/mdas/tutorials/kalecancer/">
+    <i class="fas fa-microscope" aria-hidden="true"></i>
+    <h3>Cancer research</h3>
+    <p>What do pathology images add to clinical records when predicting survival? Try it with synthetic data.</p>
+    <strong>Try the KaleCancer tutorial <span aria-hidden="true">→</span></strong>
+  </a>
+</div>
+<div class="pk-resources">
+  <div>
+    <h3>Build your own pipeline</h3>
+    <p>PyKale separates experiment settings from code. Change a dataset or model in a configuration file and reuse the other steps.</p>
+    <a href="https://pykale.readthedocs.io/en/latest/tutorial.html">Follow the pipeline tutorial <span aria-hidden="true">→</span></a>
+  </div>
+  <div>
+    <h3>Follow a learning path</h3>
+    <p>Start with <a href="https://pykale.github.io/tutorials/_gallery/others/image_classification/digit_domain_adaptation/plot_digit_domain_adaptation.html">domain adaptation on handwritten digits</a>, then choose a path in transfer learning, multimodal learning or biomedical AI.</p>
+    <a href="https://pykale.github.io/tutorials/">Browse tutorials <span aria-hidden="true">→</span></a>
+  </div>
+</div>
