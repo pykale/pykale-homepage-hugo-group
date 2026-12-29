@@ -33,7 +33,7 @@ design:
 <div class="pk-resources">
   <div>
     <h3>Build your own pipeline</h3>
-    <p>PyKale separates experiment settings from code. Change a dataset or model in a configuration file and reuse the other steps.</p>
+    <p>Start with a working example. Choose your dataset and training settings in a configuration file, then adapt the model to your research question.</p>
     <a href="https://pykale.readthedocs.io/en/latest/tutorial.html">Follow the pipeline tutorial <span aria-hidden="true">→</span></a>
   </div>
   <div>
